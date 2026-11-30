@@ -39,8 +39,8 @@ and are initial estimates, not an optimized design.
 - The LTspice center (~309 MHz) is already ~4 MHz above the 305 MHz target, so the starting values are not perfectly centered.
 - In HFSS the whole response is shifted down by ~18 MHz while the bandwidth stays almost the same. Likely cause: pad, trace and via capacitance adding to the resonators. This is a hypothesis and was not isolated.
 
-![HFSS S21](hfss/hfss_s21.png)
-![HFSS S11](hfss/hfss_s11.png)
+![HFSS S21](hfss/305Mhz%20S21%20ANSYS.jpg)
+![HFSS S11](hfss/305Mhz%20S11%20ANSYS.jpg)
 
 ## Debugging note: double peak and S11 anomaly
 
